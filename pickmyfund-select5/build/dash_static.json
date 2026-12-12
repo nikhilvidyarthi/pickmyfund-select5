@@ -1,5 +1,5 @@
 {
- "asof": "30-Nov-2026",
+ "asof": "11-Dec-2026",
  "fresh": [
   {
    "code": 105968,
@@ -7,23 +7,23 @@
    "role": "Offshore",
    "group": "Overseas slot in arbitrage",
    "aum": 76415.1172,
-   "ter": 0.0288
+   "ter": 0.0287
   },
   {
-   "code": 152084,
-   "name": "HDFC Pharma and Healthcare Fund - Regular (G)",
+   "code": 152216,
+   "name": "Kotak Healthcare Fund - Regular (G)",
    "role": "Sector",
    "group": "Healthcare",
-   "aum": 3665.7352,
-   "ter": 0.0212
+   "aum": 860.7449,
+   "ter": 0.0246
   },
   {
-   "code": 152658,
-   "name": "SBI Automotive Opportunities Fund - Regular (G)",
+   "code": 152439,
+   "name": "Edelweiss Technology Fund - Regular (G)",
    "role": "Sector",
-   "group": "Auto & Transport",
-   "aum": 5870.8069,
-   "ter": 0.02
+   "group": "IT & Technology",
+   "aum": 816.7924,
+   "ter": 0.0242
   },
   {
    "code": 122387,
@@ -31,119 +31,119 @@
    "role": "Core",
    "group": "Diversified",
    "aum": 1848.4151,
-   "ter": 0.0266
+   "ter": 0.027
   },
   {
-   "code": 145677,
-   "name": "Bank of India Small Cap Fund (G)",
+   "code": 152940,
+   "name": "TRUSTMF Small Cap Fund - Regular (G)",
    "role": "Core",
    "group": "Small cap",
-   "aum": 3685.2383,
-   "ter": 0.0222
+   "aum": 3981.1257,
+   "ter": 0.0283
   }
  ],
  "sectors": [
   {
    "sector": "Healthcare",
-   "r3": 0.04483621739130435,
-   "r6": 0.16059021739130436,
-   "r1y": 0.21101334782608697,
+   "r3": 0.08476234782608696,
+   "r6": 0.18993904347826088,
+   "r1y": 0.28691586956521736,
    "n": 23,
    "chosen": true
   },
   {
-   "sector": "Auto & Transport",
-   "r3": -0.0030329000000000003,
-   "r6": 0.12872060000000002,
-   "r1y": 0.0757062,
-   "n": 10,
+   "sector": "IT & Technology",
+   "r3": 0.1062134090909091,
+   "r6": 0.152628,
+   "r1y": -0.039792409090909094,
+   "n": 22,
    "chosen": true
   },
   {
-   "sector": "Banking & Financials",
-   "r3": 0.05679404166666666,
-   "r6": 0.12239304166666666,
-   "r1y": 0.03659572916666667,
-   "n": 48,
-   "chosen": false
-  },
-  {
-   "sector": "IT & Technology",
-   "r3": 0.014018181818181819,
-   "r6": 0.10466118181818182,
-   "r1y": -0.07494177272727273,
-   "n": 22,
+   "sector": "Auto & Transport",
+   "r3": 0.0378859,
+   "r6": 0.1116115,
+   "r1y": 0.10628839999999999,
+   "n": 10,
    "chosen": false
   },
   {
    "sector": "Consumption",
-   "r3": 0.022111666666666665,
-   "r6": 0.10017791666666667,
-   "r1y": 0.008852083333333333,
+   "r3": 0.04899216666666666,
+   "r6": 0.0771875,
+   "r1y": 0.038108444444444445,
    "n": 36,
    "chosen": false
   },
   {
+   "sector": "Banking & Financials",
+   "r3": 0.07309604166666667,
+   "r6": 0.0705099375,
+   "r1y": 0.06033754166666667,
+   "n": 48,
+   "chosen": false
+  },
+  {
    "sector": "Manufacturing",
-   "r3": -0.018790375,
-   "r6": 0.0436406875,
-   "r1y": 0.0891293125,
+   "r3": 0.010174187500000001,
+   "r6": 0.04300525,
+   "r1y": 0.136654375,
    "n": 16,
    "chosen": false
   },
   {
-   "sector": "MNC",
-   "r3": -0.02344557142857143,
-   "r6": 0.038243000000000006,
-   "r1y": 0.03347985714285714,
-   "n": 7,
-   "chosen": false
-  },
-  {
-   "sector": "Infrastructure",
-   "r3": -0.000554066666666667,
-   "r6": 0.031836899999999994,
-   "r1y": 0.017210299999999998,
-   "n": 30,
-   "chosen": false
-  },
-  {
    "sector": "Defence",
-   "r3": -0.037874,
-   "r6": 0.029694,
-   "r1y": 0.13492125,
+   "r3": 0.0092465,
+   "r6": 0.04021775,
+   "r1y": 0.244311,
    "n": 4,
    "chosen": false
   },
   {
+   "sector": "MNC",
+   "r3": 0.018761714285714288,
+   "r6": 0.03684071428571428,
+   "r1y": 0.07625614285714286,
+   "n": 7,
+   "chosen": false
+  },
+  {
    "sector": "PSU",
-   "r3": 0.01888633333333333,
-   "r6": 0.013154888888888888,
-   "r1y": -0.004725111111111114,
+   "r3": 0.039891666666666666,
+   "r6": -0.0031487777777777803,
+   "r1y": 0.03437333333333333,
    "n": 9,
    "chosen": false
   },
   {
+   "sector": "Infrastructure",
+   "r3": 0.004220333333333334,
+   "r6": -0.007039066666666667,
+   "r1y": 0.04975486666666666,
+   "n": 30,
+   "chosen": false
+  },
+  {
    "sector": "Energy & Resources",
-   "r3": -0.04254427272727273,
-   "r6": -0.06090954545454545,
-   "r1y": 0.028488454545454546,
+   "r3": -0.040753363636363636,
+   "r6": -0.06255672727272728,
+   "r1y": 0.05032018181818181,
    "n": 11,
    "chosen": false
   },
   {
    "sector": "Gold",
-   "r3": -0.1706713181818182,
-   "r6": -0.19134786363636366,
-   "r1y": -0.004855272727272727,
+   "r3": -0.1562853181818182,
+   "r6": -0.14752763636363636,
+   "r1y": -0.007898636363636365,
    "n": 22,
    "chosen": false
   },
   {
    "sector": "Silver",
-   "r3": -0.3206902,
-   "r6": -0.40011786666666666,
-   "r1y": -0.04158066666666667,
+   "r3": -0.31453973333333335,
+   "r6": -0.36737186666666666,
+   "r1y": -0.11647073333333333,
    "n": 15,
    "chosen": false
   }
@@ -151,104 +151,104 @@
  "regions": [
   {
    "sector": "Europe",
-   "r3": -0.080661,
-   "r6": -0.056952,
-   "r1y": 0.091513,
+   "r3": -0.06916,
+   "r6": -0.05451,
+   "r1y": 0.086406,
    "n": 1,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "Developed ex-US",
-   "r3": -0.088309,
-   "r6": -0.074678,
-   "r1y": 0.1162975,
+   "r3": -0.09582950000000001,
+   "r6": -0.0671105,
+   "r1y": 0.088588,
    "n": 2,
-   "chosen": false,
-   "closed": true
-  },
-  {
-   "sector": "Brazil",
-   "r3": -0.111036,
-   "r6": -0.079539,
-   "r1y": 0.038051,
-   "n": 1,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "US broad",
-   "r3": -0.07464119999999999,
-   "r6": -0.08931370000000001,
-   "r1y": 0.08834539999999999,
-   "n": 10,
+   "r3": -0.08705345454545454,
+   "r6": -0.06950572727272727,
+   "r1y": 0.06217545454545455,
+   "n": 11,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "Global",
-   "r3": -0.08616842857142858,
-   "r6": -0.09361549999999999,
-   "r1y": 0.037152,
-   "n": 14,
-   "chosen": false,
-   "closed": true
-  },
-  {
-   "sector": "ASEAN/Asia",
-   "r3": -0.13142700000000002,
-   "r6": -0.10670199999999999,
-   "r1y": 0.09359350000000001,
-   "n": 2,
+   "r3": -0.0881163076923077,
+   "r6": -0.0944326923076923,
+   "r1y": 0.022269076923076926,
+   "n": 13,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "Japan",
-   "r3": -0.121239,
-   "r6": -0.12912200000000001,
-   "r1y": 0.11815300000000001,
+   "r3": -0.1172305,
+   "r6": -0.1028445,
+   "r1y": 0.118852,
+   "n": 2,
+   "chosen": false,
+   "closed": true
+  },
+  {
+   "sector": "ASEAN/Asia",
+   "r3": -0.131206,
+   "r6": -0.11329249999999999,
+   "r1y": 0.08109250000000001,
    "n": 2,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "US tech",
-   "r3": -0.13874709999999998,
-   "r6": -0.17236089999999998,
-   "r1y": 0.0809879,
+   "r3": -0.1344845,
+   "r6": -0.1397802,
+   "r1y": 0.061501700000000006,
    "n": 10,
    "chosen": false,
    "closed": true
   },
   {
+   "sector": "Brazil",
+   "r3": -0.236032,
+   "r6": -0.169659,
+   "r1y": -0.053661,
+   "n": 1,
+   "chosen": false,
+   "closed": true
+  },
+  {
    "sector": "China/HK",
-   "r3": -0.2136075,
-   "r6": -0.231481,
-   "r1y": -0.0198465,
+   "r3": -0.209338,
+   "r6": -0.21961150000000002,
+   "r1y": -0.046254500000000004,
    "n": 2,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "Emerging mkts",
-   "r3": -0.1888896,
-   "r6": -0.233601,
-   "r1y": 0.0626766,
+   "r3": -0.1838874,
+   "r6": -0.22109399999999998,
+   "r1y": 0.052495599999999996,
    "n": 5,
    "chosen": false,
    "closed": true
   },
   {
    "sector": "Taiwan",
-   "r3": -0.361332,
-   "r6": -0.389948,
-   "r1y": 0.312961,
+   "r3": -0.311442,
+   "r6": -0.354612,
+   "r1y": 0.339119,
    "n": 1,
    "chosen": false,
    "closed": true
   }
  ],
- "arb6": 0.030492184210526317,
- "closed_note": "30 Nov 2026: every overseas region is negative over 6 months (best: Europe \u22125.7% vs arbitrage +3.1%), so the overseas 20% stays in arbitrage on the rules alone. Almost all overseas funds also remain closed to new money; Invesco has now paused new SIPs in its three FoFs as well. HDFC Defence Fund accepts only SIP/STP (Rs 25,000 per PAN)."
+ "arb6": 0.026271473684210525,
+ "closed_note": "11 Dec 2026: every overseas region is negative over 6 months (best: Europe \u22125.5% vs arbitrage +2.6%), so the overseas 20% stays in arbitrage on the rules alone. Almost all overseas funds also remain closed to new money. HDFC Defence Fund accepts only SIP/STP (Rs 25,000 per PAN)."
 }
